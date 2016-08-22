@@ -2,18 +2,12 @@ To complete this project, open this project's directory in a text editor. A text
 
 The file called `/src/assets/main.js` is where all of your JavaScript code will be written. Open this file in your text editor and file to complete these steps:
 
-## Step 1: Find Your Report Card URL
+## Step 1: Make an Ajax Call
 
-For this step, head to www.CodeSchool.com and make sure you are logged in. Once you've logged in, click on your avatar image and a dropdown menu will come up. Once the dropdown menu comes up, click on the "My Report Card" button.
+Start by [finding your Report Card URL](https://github.com/codeschool/project-jquery-badges/wiki/How-to-get-your-Report-Card-URL) on CodeSchool.com and an Ajax request that follows the following requirements:
 
-![](https://cloud.githubusercontent.com/assets/1854949/17869681/5e3853a2-6882-11e6-8f17-ef26e52586b0.gif)
+- Make an AJAX request to your Report Card URL
+- Set the `dataType` as `jsonp`
+- Be sure to add a `success` callback defined
 
-Once you've opened your Report Card, do the following:
-
-- Make sure your Report Card set to "Public" by clicking the "Make Public" button
-- Copy the URL of your report card, and add `.json` to the end of the URL string
-
-Your URL should look similar to the following: `https://www.codeschool.com/users/185856.json`
-
-
-
+You can see a [sample Ajax request](https://github.com/codeschool/project-jquery-badges/wiki/Sample-Report-Card-Ajax-Request) that is compatible with this step here.
