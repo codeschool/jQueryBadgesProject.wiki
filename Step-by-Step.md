@@ -11,3 +11,9 @@ Start by [finding your Report Card URL](https://github.com/codeschool/project-jq
 - Be sure to add a `success` callback defined
 
 You can see a [sample Ajax request](https://github.com/codeschool/project-jquery-badges/wiki/Sample-Report-Card-Ajax-Request) that is compatible with this step here.
+
+## Step 2: Add DOM Elements
+
+Within the `response` we received from our API call there will be an array of the courses you've completed on Code School. You can access this array within the `response.courses.completed` field.
+
+Let's iterate through this array and add elements into a `<div>` that has `badges` as its ID.
