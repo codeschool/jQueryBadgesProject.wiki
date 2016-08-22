@@ -1,3 +1,4 @@
+```html
 <div id="badges">
   <div class="course">
     <h3>Accelerating Through Angular 2</h3>
@@ -17,3 +18,4 @@
     <a class="btn btn-primary" target="_blank" href="http://www.codeschool.com/courses/the-sequel-to-sql">See Course</a>
   </div>
 </div>
+```
