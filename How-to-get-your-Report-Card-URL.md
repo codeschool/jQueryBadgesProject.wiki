@@ -1,4 +1,4 @@
-## How to find your Report Card URL on CodeSchoo.com
+## How to find your Report Card URL on CodeSchool.com
 
 Open your browser and navigate to www.CodeSchool.com and make sure you are logged in. Once you've logged in, click on your avatar image and a dropdown menu will appear. Once the dropdown menu appears, click on the "My Report Card" button.
 
