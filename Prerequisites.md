@@ -1,1 +1,3 @@
-Prerequisites
+In order to complete this project, you'll need to have some knowledge of JavaScript and jQuery! Aside from that, you'll need a local computer where you can install Git, and edit some files.
+
+We'll walk you through that part, so if you haven't used Git before -- don't worry. We recommend that you should have already completed Code School's [jQuert the Return Flight](https://www.codeschool.com/courses/jquery-the-return-flight) course, or have a good familiarity with jQuery & AJAX requests.
