@@ -1,0 +1,5 @@
+1. [Welcome](https://github.com/codeschool/project-jquery-badges/wiki)
+2. [Prerequisites](https://github.com/codeschool/project-jquery-badges/wiki/Prerequisites)
+3. [Setup](https://github.com/codeschool/project-jquery-badges/wiki/Setup)
+4. [What we'll build](https://github.com/codeschool/project-jquery-badges/wiki/What-we'll-build)
+5. [Step by step](https://github.com/codeschool/project-jquery-badges/wiki/Step-by-step)
