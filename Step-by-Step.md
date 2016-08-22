@@ -23,8 +23,6 @@ Loop through the `response.courses.completed` array and for each element in the 
 - right after the `<h3>`, let's add an `<img>` element that has the `src` attribute set to the `course.badge` (which contains the image URL for this course's badge).
 - after the `<img>` element, let's add an `<a>` tag that has the `btn btn-primary` CSS classes, has the `target` attribute set to `_blank`, `href` attribute set to the `course.url` and its text contents as "See Course".
 
-Here is what the ending DOM structure [should look like](https://github.com/codeschool/project-jquery-badges/wiki/Sample-DOM-Structure).
-
-By now your page should similar to this one:
+Here is what the ending DOM structure [should look like](https://github.com/codeschool/project-jquery-badges/wiki/Sample-DOM-Structure). By now your page should similar to this one:
 
 <img src="https://cloud.githubusercontent.com/assets/1854949/17868082/305fda74-687b-11e6-9d3b-2e2bab78a041.png" width="300" />
