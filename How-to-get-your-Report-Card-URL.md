@@ -11,4 +11,4 @@ Once you've opened your Report Card, do the following:
 - Make sure your Report Card set to "Public" by clicking the "Make Public" button
 - Copy the URL of your report card, and add `.json` to the end of the URL string
 
-Your URL should look similar to the following: `https://www.codeschool.com/users/1265890.json`
+Your URL should look similar to the following: `https://www.codeschool.com/users/sergiocruz.json`
